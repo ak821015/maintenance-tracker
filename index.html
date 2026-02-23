@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة أجهزة الصيانة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>نظام إدارة أجهزة الصيانة</h1>
+            <a href="add-device.html" class="btn btn-primary">إضافة جهاز جديد</a>
+        </header>
+
+        <main>
+            <h2>قائمة الأجهزة</h2>
+            <div id="devicesList" class="devices-grid">
+                <!-- سيتم إضافة الأجهزة هنا عبر JavaScript -->
+                <div class="loading">جاري تحميل الأجهزة...</div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Developed by Ali Khaled</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

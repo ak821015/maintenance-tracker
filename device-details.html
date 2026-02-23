@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الجهاز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>تفاصيل الجهاز</h1>
+            <a href="index.html" class="btn btn-secondary">العودة للرئيسية</a>
+        </header>
+
+        <main>
+            <div id="deviceDetails" class="device-details">
+                <!-- سيتم إضافة تفاصيل الجهاز هنا عبر JavaScript -->
+                <div class="loading">جاري تحميل بيانات الجهاز...</div>
+            </div>
+
+            <div id="deliverySection" class="delivery-section">
+                <button id="deliverDeviceBtn" class="btn btn-success">تسليم للزبون</button>
+                
+                <div id="deliveryForm" style="display: none;">
+                    <h3>تسليم الجهاز للزبون</h3>
+                    <div class="form-group">
+                        <label for="price">السعر:</label>
+                        <input type="number" id="price" name="price" placeholder="أدخل السعر">
+                    </div>
+                    <div class="form-group">
+                        <label for="deliveredBy">اسم الفني المسؤول عن التسليم:</label>
+                        <input type="text" id="deliveredBy" name="deliveredBy" 
+                               placeholder="أدخل اسم الفني">
+                    </div>
+                    <div class="form-actions">
+                        <button id="confirmDeliveryBtn" class="btn btn-primary">تأكيد التسليم</button>
+                        <button id="cancelDeliveryBtn" class="btn btn-secondary">إلغاء</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Developed by Ali Khaled</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

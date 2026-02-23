@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة جهاز جديد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>إضافة جهاز جديد</h1>
+            <a href="index.html" class="btn btn-secondary">العودة للرئيسية</a>
+        </header>
+
+        <main>
+            <form id="addDeviceForm" class="device-form">
+                <!-- الخطوة 1: اسم الجهاز -->
+                <div class="form-step">
+                    <h3>الخطوة 1: اسم الجهاز</h3>
+                    <div class="form-group">
+                        <label for="deviceName">اسم الجهاز:</label>
+                        <input type="text" id="deviceName" name="deviceName" required 
+                               placeholder="أدخل اسم الجهاز">
+                    </div>
+                </div>
+
+                <!-- الخطوة 2: مشكلة الجهاز -->
+                <div class="form-step">
+                    <h3>الخطوة 2: مشكلة الجهاز</h3>
+                    <div class="form-group">
+                        <label for="problem">وصف المشكلة:</label>
+                        <textarea id="problem" name="problem" required 
+                                  placeholder="اشرح مشكلة الجهاز بالتفصيل" rows="4"></textarea>
+                    </div>
+                </div>
+
+                <!-- الخطوة 3: من فك الجهاز -->
+                <div class="form-step">
+                    <h3>الخطوة 3: من قام بفك الجهاز؟</h3>
+                    <div class="form-group">
+                        <label>
+                            <input type="radio" name="openedBy" value="self" checked> 
+                            نعم، أنا من فككته
+                        </label>
+                        <label>
+                            <input type="radio" name="openedBy" value="other"> 
+                            لا، شخص آخر
+                        </label>
+                    </div>
+                    <div class="form-group" id="openedByNameGroup">
+                        <label for="openedByName">الاسم:</label>
+                        <input type="text" id="openedByName" name="openedByName" 
+                               placeholder="أدخل الاسم">
+                    </div>
+                </div>
+
+                <!-- الخطوة 4: هل تم حل المشكلة -->
+                <div class="form-step">
+                    <h3>الخطوة 4: هل تم حل المشكلة؟</h3>
+                    <div class="form-group">
+                        <label>
+                            <input type="radio" name="problemSolved" value="yes" checked> 
+                            نعم
+                        </label>
+                        <label>
+                            <input type="radio" name="problemSolved" value="no"> 
+                            لا
+                        </label>
+                    </div>
+                </div>
+
+                <!-- الخطوة 5: هل تم تسليمه لفني آخر -->
+                <div class="form-step">
+                    <h3>الخطوة 5: هل تم تسليمه لفني آخر؟</h3>
+                    <div class="form-group">
+                        <label>
+                            <input type="radio" name="handedToAnother" value="yes"> 
+                            نعم
+                        </label>
+                        <label>
+                            <input type="radio" name="handedToAnother" value="no" checked> 
+                            لا
+                        </label>
+                    </div>
+                    <div class="form-group" id="otherTechnicianGroup" style="display: none;">
+                        <label for="otherTechnicianName">اسم الفني المستلم:</label>
+                        <input type="text" id="otherTechnicianName" name="otherTechnicianName" 
+                               placeholder="أدخل اسم الفني">
+                    </div>
+                </div>
+
+                <!-- كود الجهاز (سيتم إنشاؤه تلقائياً) -->
+                <input type="hidden" id="deviceCode" name="deviceCode">
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">حفظ الجهاز</button>
+                    <button type="button" class="btn btn-secondary" onclick="window.location.href='index.html'">إلغاء</button>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>Developed by Ali Khaled</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
